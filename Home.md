@@ -32,9 +32,21 @@ For working on this module of the project you need the following:
     * Handpainted Forest
   * Forest Scene.unity
 
-# Scene Structure
-
-
+# Scene Structure Overview
+* Forest Scene
+  * Camera Controller
+    * Graphics
+    * WaveCamera
+    * MainCamera
+  * Environment
+    * Trees
+    * Terrain [Floor]
+    * Illumination
+    * Audio Sensors
+    * Browser Communications
+  * Canvas
+    * Wave Canvas
+  * EventSystem
 
 
 
