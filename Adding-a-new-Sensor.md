@@ -15,4 +15,6 @@ We already have a sensor prefab created for the ease of adding more to the proje
 
 After that you just need to set up the external references, since those cannot be saved by prefabs. So the Forest variable needs a ForestInput reference, which is the CameraController object, which you can just drag towards the empty reference in the sensor's ClickToShowSoundstrem script. The second reference you need is the BrowserCommunication one which goes into the sensor's RadioMutex script, which you can do by dragging the BrowserCommunication object towards this variable.
 
+Finally remember to set the channel where the in the RadioMutex script from where the sensor will stream from. The channel must exist and the streaming service must be running in order for it to work. If one of those conditions is not correct, then Unity will throw an exception that it cannot connect to the streaming service.
+
 Remember to add the sensor instance to it's corresponding place in the scene hierarchy to have the project maintain it's order.
