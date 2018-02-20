@@ -8,7 +8,6 @@ Here we will try to explain how the code works and their interactions between th
   * ClickToShowSoundstream
   * ForestInput
   * RadioMutex
-  * WaveFormDisplay
   * WavesController
 
 # Code
@@ -60,15 +59,13 @@ RadioMutex is a very simple script, which is located on each sensor, and has a p
 
 ## WavesController
 
-The WaveController script is located in the UnityCanvas, it holds the references for the waves which is a script of the 3DVisualizer plugin that was added to the project. Basically this scripts handles the presentation of the visualizer panel in the canvas, set ups the name of the channel, and the enlargement of the visualizer as well.
+The WaveController script is located in the UnityCanvas, it holds the references for the waves which is a script of the 3DVisualizer plugin, the scripts are OutputVis and SpectrumVis, which we will not go into detail here since their functionality can be found on the plugin documentation, we just replicated the code from OutputVis to SpectrumVis but instead of working with the time domain we modified it for the frequency domain. Basically this scripts handles the presentation of the visualizer panel in the canvas, set ups the name of the channel, and the enlargement of the visualizer as well.
 
 ### Main Functions
 
+* `public void doStart()`
 * `public void setSourceName(string name)`
-* `public void setSourceName(string name)`
-* `public void setSourceName(string name)`
-
-## WaveFormDisplay
+* `public void Enlarge()`
 
 
 
