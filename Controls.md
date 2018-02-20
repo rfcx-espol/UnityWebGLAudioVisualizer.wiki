@@ -10,4 +10,4 @@ Well since this is an interactive scene, here are the controls for interacting w
 
 ## Movement
 
-The movement is restricted to be in one spot only, but you can look around in 360° with the mouse movement.
+The movement is handled as a First Person experience, you can move around using the **Arrow** keys or **WASD** key. The camera movement is handled with the mouse movement.
